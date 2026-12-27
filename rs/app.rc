@@ -1,0 +1,29 @@
+1 ICON "../assets/app.ico"
+2 ICON "../assets/app_rec.ico"
+
+1 VERSIONINFO
+FILEVERSION 3,10,0,0
+PRODUCTVERSION 3,10,0,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404B0"
+    BEGIN
+      VALUE "CompanyName", "木匠的世界"
+      VALUE "FileDescription", "扶摇语音 - 本地离线听写三合一单文件（自动适配 x64 / ARM64 / x86；SenseVoice + Parakeet 英文 + Windows 语音包）"
+      VALUE "FileVersion", "3.10.0"
+      VALUE "InternalName", "voice_input"
+      VALUE "LegalCopyright", "Copyright (C) 2026 木匠的世界（制作人）"
+      VALUE "OriginalFilename", "扶摇语音.exe"
+      VALUE "ProductName", "扶摇语音"
+      VALUE "ProductVersion", "3.10.0"
+      VALUE "Comments", "扶摇语音，制作人：木匠的世界。三合一单文件：同一个 exe 自动适配 x64 / ARM64 / x86。识别模型：SenseVoice-Small (FunAudioLLM)、Parakeet-TDT_CTC 110M (NVIDIA)、Windows 语音包；断句：Silero VAD；运行时：sherpa-onnx (k2-fsa)、ONNX Runtime (Microsoft)。"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x804, 0x4B0
+  END
+END
